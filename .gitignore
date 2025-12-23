@@ -1,0 +1,13 @@
+# data files (private)
+expenses.json
+runs.txt
+runs.json
+runs_*.json
+
+# temp / test
+test*.py
+*.txt
+
+# python cache
+__pycache__/
+*.pyc
